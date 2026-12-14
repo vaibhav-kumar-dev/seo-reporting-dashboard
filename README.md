@@ -1,6 +1,6 @@
 # SEO and AI Search Report (Looker Studio layout)
 
-Live demo: https://vaibhavkumar-wpdev.github.io/seo-reporting-dashboard/
+Live demo: https://vaibhav-kumar-dev.github.io/seo-reporting-dashboard/
 
 The monthly report layout I build in Looker Studio for local service businesses, recreated here with sample data.
 
